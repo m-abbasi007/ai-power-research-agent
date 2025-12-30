@@ -1,0 +1,16 @@
+
+
+
+# Core UI
+streamlit
+# Environment variables
+python-dotenv
+# LangChain core
+langchain==0.1.16
+langchain-community==0.0.32
+langchain-groq==0.0.1
+# Search & knowledge tools
+duckduckgo-search
+wikipedia
+arxiv
+requests
